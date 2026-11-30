@@ -50,6 +50,10 @@ ChatGPT 网页端能进，登录 Codex 却卡在手机号验证，验证码还�
 
 **免费账号更容易触发吗？** 有可能。免费额度容易被滥用，平台会更小心。稳定网络、正常使用，通常更稳。
 
+需要接码的话，还是这个入口（同上，邀请链接）：
+
+<https://www.dogesms.com/r/coderwhy>
+
 更多细节：
 
 - [排查指南](docs/codex-phone-verification-guide.md)
