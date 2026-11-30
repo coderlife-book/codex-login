@@ -48,8 +48,6 @@ ChatGPT 网页端能进，登录 Codex 却卡在手机号验证，验证码还�
 
 <https://www.dogesms.com/r/coderwhy>
 
-> 注册后我会拿到返佣，价格不变。
-
 更多细节：
 
 - [排查指南](docs/codex-phone-verification-guide.md)
