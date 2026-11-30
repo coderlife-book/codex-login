@@ -49,8 +49,4 @@ ChatGPT 网页端能打开，但登录 Codex 时被要求手机号验证。验�
 
 ## 补充信息
 
-需要接码的话，可以从 DogeSMS 这个邀请入口进：
-
-<https://www.dogesms.com/r/coderwhy>
-
 别在 Issue 里贴完整手机号、验证码、账号密码。
