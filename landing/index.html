@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Codex 登录要手机号验证？先按这 4 步处理</title>
+<meta name="description" content="Codex 登录被要求手机号验证、验证码收不到？先稳定网络、停几分钟、重新登录，仍然要号码再考虑接码。附原因与常见问题。">
+<meta name="color-scheme" content="light dark">
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1b1f24;
+    --muted: #5c6672;
+    --line: #e3e7ec;
+    --card: #f6f8fa;
+    --accent: #0b6b3a;
+    --accent-fg: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d1117;
+      --fg: #e6edf3;
+      --muted: #9aa7b4;
+      --line: #262c36;
+      --card: #151b23;
+      --accent: #2ea043;
+      --accent-fg: #06110a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 17px/1.75 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  }
+  main { max-width: 640px; margin: 0 auto; padding: 48px 20px 24px; }
+  h1 { font-size: 30px; line-height: 1.35; margin: 0 0 16px; letter-spacing: -.01em; }
+  .lead { color: var(--muted); margin: 0 0 28px; }
+  h2 { font-size: 19px; margin: 36px 0 12px; }
+  ol.steps { list-style: none; counter-reset: s; padding: 0; margin: 0 0 8px; }
+  ol.steps li {
+    counter-increment: s;
+    position: relative;
+    padding: 14px 16px 14px 52px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    margin-bottom: 10px;
+  }
+  ol.steps li::before {
+    content: counter(s);
+    position: absolute; left: 16px; top: 15px;
+    width: 22px; height: 22px; border-radius: 50%;
+    background: var(--card); color: var(--muted);
+    font-size: 13px; line-height: 22px; text-align: center;
+    font-variant-numeric: tabular-nums;
+  }
+  ol.steps strong { display: block; }
+  ol.steps span { color: var(--muted); font-size: 15px; }
+  .cta {
+    display: block; text-align: center;
+    background: var(--accent); color: var(--accent-fg);
+    text-decoration: none; font-weight: 600;
+    padding: 15px 20px; border-radius: 10px;
+  }
+  .cta:hover { filter: brightness(1.06); }
+  .cta-wrap { margin: 22px 0 10px; }
+  .disclosure { color: var(--muted); font-size: 13px; margin: 0 0 8px; }
+  ul { padding-left: 20px; margin: 0 0 16px; }
+  li { margin: 6px 0; }
+  details {
+    border: 1px solid var(--line); border-radius: 10px;
+    padding: 12px 16px; margin-bottom: 10px;
+  }
+  summary { cursor: pointer; font-weight: 600; }
+  details p { margin: 10px 0 2px; color: var(--muted); }
+  footer {
+    max-width: 640px; margin: 0 auto; padding: 8px 20px 56px;
+    color: var(--muted); font-size: 13px;
+  }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Codex 登录要手机号验证？先别急着重发验证码</h1>
+  <p class="lead">ChatGPT 网页端能进，登录 Codex 却卡在手机号验证，验证码还收不到。多数时候不是 Codex 坏了，是网络、账号状态、号码历史叠在一起。</p>
+
+  <ol class="steps">
+    <li><strong>先停手</strong><span>连续点「重新发送」只会让风控更严。</span></li>
+    <li><strong>固定网络</strong><span>别一边失败一边切节点、切国家、换浏览器。</span></li>
+    <li><strong>等几分钟</strong><span>过 5 分钟，重新登录一次 Codex。</span></li>
+    <li><strong>换能收码的号码</strong><span>页面明确要手机号，就绕不开短信这一步。</span></li>
+  </ol>
+
+  <p class="cta-wrap"><a class="cta" href="/go/codex" rel="nofollow sponsored">第 4 步：打开接码入口</a></p>
+  <p class="disclosure">通过上面的链接注册，我会拿到返佣，价格和你直接注册一样。</p>
+
+  <h2>为什么会被要求验证</h2>
+  <ul>
+    <li>节点被太多人用过，或者短时间内切了太多地区。</li>
+    <li>账号以前只聊天，最近突然高频用 Codex。</li>
+    <li>号码以前被别人绑过，平台已经不认。</li>
+  </ul>
+
+  <h2>选号时注意</h2>
+  <ul>
+    <li>选对服务项，别买错平台。</li>
+    <li>看清国家/地区、价格和成功率。</li>
+    <li>一个号码等太久没短信就换，别硬等。</li>
+  </ul>
+
+  <h2>别这么干</h2>
+  <ul>
+    <li>批量注册、薅免费额度。</li>
+    <li>同一网络反复登录一堆账号。</li>
+    <li>相信「百分百过验证」的说法。</li>
+    <li>把公共接码号码当找回账号的唯一方式。</li>
+  </ul>
+
+  <h2>常见问题</h2>
+  <details>
+    <summary>是不是 OpenAI 在针对我的账号？</summary>
+    <p>大概率不是。节点不干净、用法突变、号码被人用过，正常用户也会被误伤。</p>
+  </details>
+  <details>
+    <summary>接码平台为什么收不到验证码？</summary>
+    <p>号码被太多账号用过、号段本身不好用，或者目标平台根本没发短信。收不到不一定是平台坏了，换个号码。</p>
+  </details>
+  <details>
+    <summary>免费账号更容易触发吗？</summary>
+    <p>有可能。免费额度容易被滥用，平台会更小心。稳定网络、正常使用，通常更稳。</p>
+  </details>
+
+  <h2>还要号码？</h2>
+  <p class="cta-wrap"><a class="cta" href="/go/codex" rel="nofollow sponsored">打开接码入口</a></p>
+  <p class="disclosure">邀请链接，注册后我会获得返佣，价格不变。</p>
+</main>
+
+<footer>
+  这是排查指南，不承诺验证一定通过。<br>
+  更长的版本在 GitHub：<a href="https://github.com/coderlife-book/codex-login" rel="nofollow">coderlife-book/codex-login</a> · 更新于 2026-11-30
+</footer>
+</body>
+</html>
