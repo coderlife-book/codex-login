@@ -27,3 +27,4 @@ ChatGPT 网页端能正常用，登录 Codex 时却被要求验证手机号，�
 - [常见问题](docs/faq.md)
 - [Issue 草稿](docs/github-issue-draft.md)
 - [素材来源](docs/source-notes.md)
+- [验证问答合集](https://github.com/coderlife-book/chatgpt-codex-login-verification)：几十个具体问题的短答案
