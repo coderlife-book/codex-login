@@ -13,8 +13,6 @@ ChatGPT 网页端能进，登录 Codex 却卡在手机号验证，验证码还�
 
 <https://www.dogesms.com/r/coderwhy>
 
-> 通过上面的链接注册，我会拿到返佣，价格和你直接注册一样。
-
 选号时注意：
 
 - 选对平台，别买错服务项。
@@ -58,4 +56,4 @@ ChatGPT 网页端能进，登录 Codex 却卡在手机号验证，验证码还�
 
 ---
 
-English: what to do when Codex asks for phone verification and the SMS code never arrives — likely causes (shared proxy nodes, sudden heavy usage, reused numbers), what to try first, and how to receive a code. The links above are affiliate links.
+English: what to do when Codex asks for phone verification and the SMS code never arrives — likely causes (shared proxy nodes, sudden heavy usage, reused numbers), what to try first, and how to receive a code.
